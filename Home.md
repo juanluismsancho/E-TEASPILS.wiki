@@ -20,3 +20,4 @@
 5. Very good
 
 
+![architecture](https://github.com/juanluismsancho/E-TEASPILS/blob/main/architecture.JPG)
