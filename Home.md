@@ -10,7 +10,7 @@
 
 ## R/W cadence configuration:
 * (R) Read: How often data is read from sensors
-* (W) Write: How often data is stored in disk (SD-card) / upload into IoT platform.
+* (W) Write: How often data is stored in disk (SD-card) and uploaded into IoT platform.
 
 ## Ranges
 1. Very bad
