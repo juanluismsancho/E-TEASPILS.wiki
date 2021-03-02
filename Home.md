@@ -1,6 +1,4 @@
-# Welcome to the E+ TEASPILS wiki!
-
-# TEASPILS IoT system configuration
+# IoT system configuration
 
 ## Variables
 * (N) Noise [decibels]
