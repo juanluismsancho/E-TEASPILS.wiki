@@ -19,7 +19,7 @@
 4. Good
 5. Very good
 
-Display mode
+## Display mode
 * Fixed
 * Carousel [delay in seconds]
 
