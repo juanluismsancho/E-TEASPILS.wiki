@@ -1,5 +1,14 @@
 # IoT system configuration
 
+## Display modes
+### LCD
+* Fixed
+* Carousel [delay in seconds]
+### LED
+* Red: No connection to IoT platform
+* Blue: Cannot read/write into SD card. Clock error.
+* Yellow: No connection to internet 
+
 ## Variables
 * (N) Noise [decibels]
 * (C) CO2 [ppm]
@@ -8,7 +17,7 @@
 * (L) Light [lux]
 * (S) Soil moisture [TBD]
 
-## R/W cadence configuration (reads/writes per second)
+### R/W cadence configuration (reads/writes per second)
 * (R) Read: How often data is read from sensors
 * (W) Write: How often data is stored in disk (SD-card) and uploaded into IoT platform.
 
@@ -22,8 +31,7 @@
 | S  | TBD | 60 |
 
 
-
-## Scale
+### Scale
 1. Very bad
 2. Bad
 3. Neither good nor bad (neutral)
@@ -42,13 +50,5 @@
 N and C are inverted scales, the higher values the worse for well-being.
 T is a complex rule, as it is bad for both higher and lower values.
 
-## Display modes
-### LCD
-* Fixed
-* Carousel [delay in seconds]
-### LED
-* Red: No IoT platform
-* Blue: Cannot read/write into SD card. Clock error.
-* Yellow: No internet 
 
 ![architecture](https://github.com/juanluismsancho/E-TEASPILS/blob/main/architecture.JPG)
