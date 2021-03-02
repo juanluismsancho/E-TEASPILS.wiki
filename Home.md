@@ -40,7 +40,7 @@
 | S | Content | Content | Content | Content | Content |
 
 N and C are inverted scales, the higher values the worse for well-being.
-T is a complex rule. It is bad for both higher and lower values.
+T is a complex rule, as it is bad for both higher and lower values.
 
 ## Display modes
 * Fixed
