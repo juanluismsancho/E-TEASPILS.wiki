@@ -19,5 +19,9 @@
 4. Good
 5. Very good
 
+Display mode
+* Fixed
+* Carousel [delay in seconds]
+
 
 ![architecture](https://github.com/juanluismsancho/E-TEASPILS/blob/main/architecture.JPG)
