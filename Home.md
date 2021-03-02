@@ -14,12 +14,12 @@
 
 | Cadence  | R | W |
 | -------  | ------------- | ------------- |
-| N  | 1 | 60 |
-| C  | 10 | 60 |
-| T  | 5*60 | 60 |
-| H  | 5*60 | 60 |
-| L  | 5*60 | 60 |
-| S  | 5*60 | 60 |
+| N  | TBD | 60 |
+| C  | TBD | 60 |
+| T  | TBD | 60 |
+| H  | TBD | 60 |
+| L  | TBD | 60 |
+| S  | TBD | 60 |
 
 
 
@@ -33,18 +33,22 @@
 | Scale  | 1 | 2 | 3 | 4 | 5 |
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | N | 100< | 80-100 | 79-70 | 69-40 | 0-40 |
-| C | Content | Content | Content | Content | Content |
-| T | Content | Content | 18-25 | Content | Content |
-| H | Content | Content | Content | Content | Content |
-| L | Content | Content | Content | Content | Content |
-| S | Content | Content | Content | Content | Content |
+| C | TBD | TBD | TBD | TBD | TBD |
+| T | TBD | TBD | 18-25 | TBD | TBD |
+| H | TBD | TBD | TBD | TBD | TBD |
+| L | TBD | TBD | TBD | TBD | TBD |
+| S | TBD | TBD | TBD | TBD | TBD |
 
 N and C are inverted scales, the higher values the worse for well-being.
 T is a complex rule, as it is bad for both higher and lower values.
 
 ## Display modes
+### LCD
 * Fixed
 * Carousel [delay in seconds]
-
+### LED
+* Red: No IoT platform
+* Blue: Cannot read/write into SD card. Clock error.
+* Yellow: No internet 
 
 ![architecture](https://github.com/juanluismsancho/E-TEASPILS/blob/main/architecture.JPG)
