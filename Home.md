@@ -21,7 +21,7 @@
 | L  | 5*60 | 60 |
 | S  | 5*60 | 60 |
 
-W
+
 
 ## Scale
 1. Very bad
@@ -38,6 +38,7 @@ W
 | H | Content | Content | Content | Content | Content |
 | L | Content | Content | Content | Content | Content |
 | S | Content | Content | Content | Content | Content |
+
 N and C are inverted scales, the higher values the worse for well-being.
 T is a complex rule. It is bad for higher and lower values.
 
