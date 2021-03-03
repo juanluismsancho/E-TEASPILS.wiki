@@ -6,9 +6,9 @@
 * Fixed
 * Carousel [delay in seconds]
 ### LED
-* Red: No connection to IoT platform
-* Blue: Cannot read/write into SD card. Clock error.
-* Yellow: No connection to internet 
+* Red: Cannot read/write into SD card. Clock error.
+* Blue: No connection to IoT platform.
+* Yellow: No connection to internet.
 
 ## Variables
 * (N) Noise [decibels]
