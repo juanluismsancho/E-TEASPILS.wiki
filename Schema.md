@@ -19,10 +19,13 @@ Fritzing screenshot
 * SIG (Amarillo) <-->
 
 # LIGHT SENSOR
-* SCL <-->
-* VDD <-->
-* GND <-->
-* SDA <-->
+* GND (Negro) <-->
+* VCC (Rojo) <-->
+
+* SCL (Morado) <-->
+* VDD (Rojo) <-->
+* GND (Negro) <-->
+* SDA (Azul) <-->
 
 # LED RING
 * GND (Negro) <-->
