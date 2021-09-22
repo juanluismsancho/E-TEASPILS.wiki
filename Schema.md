@@ -4,6 +4,7 @@ Fritzing screenshot
 [Componentes y datasheets](https://upm365.sharepoint.com/sites/TEASPILS/SitePages/Sensores.aspx)
 
 # ESP32
+![](https://cdn.shopify.com/s/files/1/1509/1638/files/ESP_-_32_NodeMCU_Developmentboard_Pinout_Diagram.jpg)
 
 # SCD30
 * VDD <--> 3.3V ESP32
