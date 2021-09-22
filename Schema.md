@@ -5,10 +5,10 @@ Frizting screenshot
 # ESP32
 
 # SCD30
-* VDD <-->
-* GND <-->
-* TX/SCL <-->
-* RX/SDA <-->
+* VDD <--> 3.3V ESP32
+* GND <--> GND ESP32
+* TX/SCL <--> IO22 ESP32
+* RX/SDA <--> IO21 ESP32
 
 # MOISTURE SENSOR
 
