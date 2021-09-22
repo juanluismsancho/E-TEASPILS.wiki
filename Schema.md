@@ -48,10 +48,12 @@ Fritzing screenshot
 * VCC (xx) <-->
 * GND (xx) <-->
 
-# CLOCK
-* GND (xx) <-->
-* VCC (xx) <-->
+# Real Time Clock (RTC)
+* 32K (xx) <-->
+* SQW (xx) <-->
 * SCL (xx) <-->
 * SDA (xx) <-->
+* VCC (xx) <-->
+* GND (xx) <-->
 
 ![Spike v1](https://github.com/juanluismsancho/E-TEASPILS/blob/main/IMG_7440.JPG)
