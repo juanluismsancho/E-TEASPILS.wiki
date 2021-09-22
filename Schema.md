@@ -12,10 +12,10 @@ Fritzing screenshot
 * RX/SDA <--> IO?? ESP32
 
 # MOISTURE SENSOR
-* Amarillo
-* Blanco
-* Rojo
-* Negro
+* GND (Negro) <-->
+* VCC (Rojo) <-->
+* NC (Blanco) <-->
+* SIG (Amarillo) <-->
 
 # LIGHT SENSOR
 * SCL <-->
@@ -24,6 +24,10 @@ Fritzing screenshot
 * SDA <-->
 
 # LED RING
+* GND (Negro) <-->
+* VCC (Rojo) <-->
+* IN (xx) <-->
+* OUT (Verde) <-->
 
 # OLED Display
 * GND (Negro) <-->
@@ -31,16 +35,23 @@ Fritzing screenshot
 * SCL (Morado) <-->
 * SDA (Azul) <-->
 
-
 # LEDs 
 ## Red
 ## Blue
 ## Yellow
 
-
-
-# SDCARD
+# Micro SDCARD adapter
+* CS (xx) <-->
+* SCK (xx) <-->
+* MOSI (xx) <-->
+* MISO (xx) <-->
+* VCC (xx) <-->
+* GND (xx) <-->
 
 # CLOCK
+* GND (xx) <-->
+* VCC (xx) <-->
+* SCL (xx) <-->
+* SDA (xx) <-->
 
 ![Spike v1](https://github.com/juanluismsancho/E-TEASPILS/blob/main/IMG_7440.JPG)
