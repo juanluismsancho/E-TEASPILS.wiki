@@ -1,6 +1,7 @@
 Describe electronic schema here
-Frizting screenshot
+Fritzing screenshot
 
+[Componentes y datasheets](https://upm365.sharepoint.com/sites/TEASPILS/SitePages/Sensores.aspx)
 
 # ESP32
 
@@ -11,6 +12,10 @@ Frizting screenshot
 * RX/SDA <--> IO21 ESP32
 
 # MOISTURE SENSOR
+* Amarillo
+* Blanco
+* Rojo
+* Negro
 
 # LIGHT SENSOR
 
