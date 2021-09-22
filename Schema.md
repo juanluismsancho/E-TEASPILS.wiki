@@ -8,8 +8,8 @@ Fritzing screenshot
 # SCD30
 * VDD <--> 3.3V ESP32
 * GND <--> GND ESP32
-* TX/SCL <--> IO22 ESP32
-* RX/SDA <--> IO21 ESP32
+* TX/SCL <--> IO?? ESP32
+* RX/SDA <--> IO?? ESP32
 
 # MOISTURE SENSOR
 * Amarillo
@@ -18,10 +18,19 @@ Fritzing screenshot
 * Negro
 
 # LIGHT SENSOR
+* SCL <-->
+* VDD <-->
+* GND <-->
+* SDA <-->
 
 # LED RING
 
 # OLED Display
+* GND (Negro) <-->
+* VCC (Rojo) <-->
+* SCL (Morado) <-->
+* SDA (Azul) <-->
+
 
 # LEDs 
 ## Red
@@ -34,3 +43,4 @@ Fritzing screenshot
 
 # CLOCK
 
+![Spike v1](https://github.com/juanluismsancho/E-TEASPILS/blob/main/IMG_7440.JPG)
