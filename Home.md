@@ -1,5 +1,7 @@
 # IoT system configuration
-[home][[chatbot](https://github.com/juanluismsancho/E-TEASPILS/wiki/Chatbot)]
+[home][[chatbot](https://github.com/juanluismsancho/E-TEASPILS/wiki/Chatbot)][[schema](https://github.com/juanluismsancho/E-TEASPILS/wiki/schema)]
+
+https://github.com/juanluismsancho/E-TEASPILS/blob/main/IMG_7440.JPG
 
 ## Display modes
 ### Oled LCD
