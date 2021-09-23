@@ -1,10 +1,7 @@
-Describe electronic schema here
-Fritzing screenshot
+Describe electronic schema
 
 [Componentes y datasheets](https://upm365.sharepoint.com/sites/TEASPILS/SitePages/Sensores.aspx)
 
-# ESP32
-![](https://github.com/juanluismsancho/E-TEASPILS/blob/main/esp32.png)
 
 # SCD30
 * VDD <--> 3.3V ESP32
@@ -61,3 +58,6 @@ Fritzing screenshot
 * GND (xx) <-->
 
 ![Spike v1](https://github.com/juanluismsancho/E-TEASPILS/blob/main/IMG_7440.JPG)
+
+# ESP32
+![](https://github.com/juanluismsancho/E-TEASPILS/blob/main/esp32.png)
