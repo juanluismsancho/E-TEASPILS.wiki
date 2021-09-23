@@ -3,59 +3,41 @@ Describe electronic schema
 [Componentes y datasheets](https://upm365.sharepoint.com/sites/TEASPILS/SitePages/Sensores.aspx)
 
 
-# SCD30
-* VDD <--> 3.3V ESP32
+# SCD30, LiGHT SENSOR, (RTC) CLOCK AND OLED DISPLAY 
+I2C Interface
+* VDD <--> 5V ESP32
 * GND <--> GND ESP32
-* TX/SCL <--> IO?? ESP32
-* RX/SDA <--> IO?? ESP32
+* TX/SCL <--> 22 ESP32
+* RX/SDA <--> 21 ESP32
 
 # MOISTURE SENSOR
-* GND (Negro) <-->
-* VCC (Rojo) <-->
+* GND (Negro) <--> GND ESP32
+* VCC (Rojo) <--> 5V ESP32
 * NC (Blanco) <-->
-* SIG (Amarillo) <-->
-
-# LIGHT SENSOR
-* GND (Negro) <-->
-* VCC (Rojo) <-->
-
-* SCL (Morado) <-->
-* VDD (Rojo) <-->
-* GND (Negro) <-->
-* SDA (Azul) <-->
+* SIG (Amarillo) <--> 35 ESP32
 
 # LED RING
-* GND (Negro) <-->
-* VCC (Rojo) <-->
-* IN (xx) <-->
-* OUT (Verde) <-->
+* GND (Negro) <--> GND ESP32
+* VCC (Rojo) <--> 5V ESP32
+* IN (Verde) <--> 13 ESP32
+* OUT (xx) <-->
 
-# OLED Display
-* GND (Negro) <-->
-* VCC (Rojo) <-->
-* SCL (Morado) <-->
-* SDA (Azul) <-->
 
 # LEDs 
-## Red
-## Blue
-## Yellow
+## Red <--> 17 ESP32
+## Blue <--> 16 ESP32
+## Yellow <--> 4 ESP32
 
 # Micro SDCARD adapter
-* CS (xx) <-->
-* SCK (xx) <-->
-* MOSI (xx) <-->
-* MISO (xx) <-->
-* VCC (xx) <-->
-* GND (xx) <-->
+SPI Interface
+* CS (xx) <--> 5 ESP32
+* SCK (xx) <--> 18 ESP32
+* MOSI (xx) <--> 23 ESP32
+* MISO (xx) <--> 19 ESP32
+* VCC (xx) <--> 5V ESP32
+* GND (xx) <--> GND ESP32
 
-# Real Time Clock (RTC)
-* 32K (xx) <-->
-* SQW (xx) <-->
-* SCL (xx) <-->
-* SDA (xx) <-->
-* VCC (xx) <-->
-* GND (xx) <-->
+
 
 ![Spike v1](https://github.com/juanluismsancho/E-TEASPILS/blob/main/IMG_7440.JPG)
 
