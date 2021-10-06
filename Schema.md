@@ -24,9 +24,9 @@ I2C Interface
 
 
 # LEDs 
-## Red <--> 17 ESP32
+## Red <--> 4 ESP32
 ## Blue <--> 16 ESP32
-## Yellow <--> 4 ESP32
+## Yellow <--> 17 ESP32
 
 # Micro SDCARD adapter
 SPI Interface
